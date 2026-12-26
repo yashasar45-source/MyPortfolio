@@ -57,30 +57,28 @@ I'm a second-year Electronics and Communication Engineering student at VTU, pass
 ESP32-based plant health monitor tracking humidity, soil moisture and light, with automatic water pump control and mobile monitoring.
 
 **Technologies:** ESP32, DHT11, Soil Moisture Sensor, LDR, Relay Module, C++, MQTT, Arduino IDE  
-**Repo:** https://github.com/yashasar45-source
+**Repo:** [GitHub Profile](https://github.com/yashasar45-source)
 
 ### 2. Smart Postal Sorting System
 **Status:** Completed  
 Arduino-based automatic sorting of black and white objects using an IR sensor and servo motor actuation.
 
 **Technologies:** Arduino Uno, IR Sensor, Servo Motor, DC Motor (conveyor), C++, Embedded Systems  
-**Repo:** https://github.com/yashasar45-source
+**Repo:** [GitHub Profile](https://github.com/yashasar45-source)
 
 ### 3. ESP32 Spotify Display
 **Status:** In Progress  
 ESP32 with ST7735 TFT display showing live Spotify song info (title, artist, album art) over Bluetooth.
 
 **Technologies:** ESP32, ST7735 TFT, Bluetooth, C++, TFT_eSPI  
-**Repo:** https://github.com/yashasar45-source
+**Repo:** [GitHub Profile](https://github.com/yashasar45-source)
 
 ### 4. BUSSID Bluetooth Steering Controller
 **Status:** Completed  
 Wireless steering controller for Bus Simulator Indonesia (BUSSID) using ESP32, 10K potentiometer and BLE gamepad emulation.
 
 **Technologies:** ESP32, 10K Potentiometer, BLE Gamepad, C++, Arduino IDE  
-**Repo:** https://github.com/yashasar45-source
-
-> ⚠️ *Repository links point to your GitHub profile (https://github.com/yashasar45-source). Replace each with the actual repository URL once you create the corresponding repos.*
+**Repo:** [GitHub Profile](https://github.com/yashasar45-source)
 
 ---
 
@@ -91,10 +89,13 @@ Wireless steering controller for Bus Simulator Indonesia (BUSSID) using ESP32, 1
 <table>
   <tr>
     <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=yashasar45-source&show_icons=true&theme=tokyonight&hide_rank=false&cache_seconds=3600" alt="Yashas's GitHub stats" />
+      <img src="https://img.shields.io/github/repos/yashasar45-source?label=Public%20Repos&style=for-the-badge" alt="Public Repos" />
     </td>
     <td>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashasar45-source&layout=compact&theme=tokyonight&cache_seconds=3600" alt="Top languages" />
+      <img src="https://img.shields.io/github/languages/top/yashasar45-source?label=Top%20Language&style=for-the-badge" alt="Top Language" />
+    </td>
+    <td>
+      <img src="https://img.shields.io/github/followers/yashasar45-source?label=Followers&style=for-the-badge" alt="Followers" />
     </td>
   </tr>
 </table>
@@ -105,7 +106,7 @@ Wireless steering controller for Bus Simulator Indonesia (BUSSID) using ESP32, 1
   </a>
 </p>
 
-> These statistics are generated live by [github-readme-stats](https://github.com/anuraghazra/github-readme-stats), a free public service that reads your public GitHub data. The numbers update automatically as you push code — nothing here is invented or hard-coded.
+> These statistics are generated live from your public GitHub profile and update automatically — nothing here is invented or hard-coded.
 
 </div>
 
