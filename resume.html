@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resume — Yashas R</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .resume-page { max-width: 900px; margin: 0 auto; padding: 60px 24px 80px; }
+  .glass { background: rgba(22,27,46,0.6); backdrop-filter: blur(14px); border: 1px solid var(--border); border-radius: var(--radius); padding: 32px; margin-bottom: 24px; }
+  .resume-header { text-align: center; margin-bottom: 40px; }
+  .resume-header h1 { font-family: 'Space Grotesk', sans-serif; font-size: 40px; margin-bottom: 6px; }
+  .resume-header p { color: var(--muted); }
+  .resume-section h2 { font-family: 'Space Grotesk', sans-serif; font-size: 22px; margin-bottom: 16px; background: linear-gradient(135deg, var(--accent), var(--accent-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .resume-item { margin-bottom: 18px; }
+  .resume-item h3 { font-size: 17px; margin-bottom: 4px; }
+  .resume-item .meta { color: var(--accent-2); font-size: 13px; margin-bottom: 6px; }
+  .resume-item p { color: var(--muted); font-size: 15px; }
+  .resume-list { list-style: none; padding: 0; }
+  .resume-list li { color: var(--muted); padding: 6px 0; border-bottom: 1px solid var(--border); }
+  .resume-list li:last-child { border-bottom: none; }
+  .back-link { display: inline-block; margin-bottom: 24px; color: var(--accent); text-decoration: none; font-weight: 600; }
+  .back-link:hover { color: var(--accent-2); }
+  @media (max-width: 600px) { .resume-header h1 { font-size: 30px; } }
+  @media print {
+    body { background: #fff; color: #000; }
+    .glass { background: #fff; border: 1px solid #ccc; backdrop-filter: none; }
+    .resume-section h2 { color: #333; background: none; -webkit-text-fill-color: #333; }
+    .resume-item h3, .resume-header h1 { color: #000; }
+    .meta, .resume-item p, .resume-list li, .resume-header p { color: #333; }
+    .back-link { display: none; }
+  }
+</style>
+</head>
+<body>
+  <div class="resume-page">
+    <a href="index.html" class="back-link">← Back to Portfolio</a>
+    <div class="glass resume-header">
+      <h1>Yashas R</h1>
+      <p>Electronics & IoT Engineer</p>
+      <p>yashasar45@gmail.com · github.com/yashasar45-source · linkedin.com/in/yashas-a-r-5627432b2</p>
+    </div>
+
+    <div class="glass resume-section">
+      <h2>Education</h2>
+      <div class="resume-item">
+        <h3>Bachelor of Engineering (B.E.)</h3>
+        <div class="meta">Electronics and Communication Engineering · 2nd Year · Currently Pursuing</div>
+        <p>Visvesvaraya Technological University (VTU). [College name and CGPA to be added.]</p>
+      </div>
+    </div>
+
+    <div class="glass resume-section">
+      <h2>Electronics & Communication Engineering</h2>
+      <p>Core coursework and focus areas: [Add subjects / specialization].</p>
+    </div>
+
+    <div class="glass resume-section">
+      <h2>Technical Skills</h2>
+      <ul class="resume-list">
+        <li>Embedded C/C++, Arduino, ESP32, STM32</li>
+        <li>PCB Design (KiCad), Soldering & Debugging</li>
+        <li>MQTT, LoRaWAN, AWS IoT, Node-RED</li>
+        <li>Python, Node.js, REST APIs</li>
+      </ul>
+    </div>
+
+    <div class="glass resume-section">
+      <h2>Projects</h2>
+      <div class="resume-item">
+        <h3>Plant Health Monitoring System</h3>
+        <div class="meta">ESP32 · DHT11 · Soil Moisture · LDR</div>
+        <p>ESP32-based plant health monitor with automatic water pump control and mobile monitoring.</p>
+      </div>
+      <div class="resume-item">
+        <h3>Smart Postal Sorting System</h3>
+        <div class="meta">Arduino Uno · IR Sensor · Servo Motor</div>
+        <p>Automatic sorting of black and white objects using IR sensor and servo actuation.</p>
+      </div>
+      <div class="resume-item">
+        <h3>ESP32 Spotify Display</h3>
+        <div class="meta">ESP32 · ST7735 TFT · Bluetooth</div>
+        <p>Live Spotify song info display over Bluetooth.</p>
+      </div>
+      <div class="resume-item">
+        <h3>BUSSID Bluetooth Steering Controller</h3>
+        <div class="meta">ESP32 · 10K Potentiometer · BLE Gamepad</div>
+        <p>Wireless steering controller for Bus Simulator Indonesia.</p>
+      </div>
+    </div>
+
+    <div class="glass resume-section">
+      <h2>Certifications</h2>
+      <p>[Add certifications here — placeholders only.]</p>
+    </div>
+
+    <div class="glass resume-section">
+      <h2>Contact Information</h2>
+      <ul class="resume-list">
+        <li>Email: yashasar45@gmail.com</li>
+        <li>GitHub: github.com/yashasar45-source</li>
+        <li>LinkedIn: linkedin.com/in/yashas-a-r-5627432b2</li>
+      </ul>
+    </div>
+  </div>
+  <script>
+    if (new URLSearchParams(location.search).get('print') === '1') {
+      window.addEventListener('load', () => setTimeout(() => window.print(), 400));
+    }
+  </script>
+</body>
+</html>

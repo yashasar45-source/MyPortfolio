@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio — Electronics & IoT Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="logo">YR<span class="dot">.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+
+  <section id="hero" class="hero">
+    <div class="hero-bg"></div>
+    <canvas id="particles"></canvas>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Hello, I'm</p>
+      <h1 class="hero-title">Yashas <span class="gradient-text">R</span></h1>
+      <h2 class="hero-subtitle" id="typed"></h2>
+      <p class="hero-desc">Building connected devices, embedded systems, and intelligent IoT solutions — from circuit to cloud.</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.5-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3z"/></svg>
+        </a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6v6.3h-4v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></svg>
+        </a>
+        <a href="mailto:yashasar45@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        </a>
+      </div>
+    </div>
+    <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+      <span></span>
+    </a>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">About Me</span>
+        <h2>Crafting hardware that talks to the cloud</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>I'm an electronics & IoT engineer passionate about turning ideas into working connected devices. I design PCBs, write firmware, and build cloud dashboards that bring sensor data to life.</p>
+          <p>From low-power sensor nodes to smart home automation, I enjoy the full stack of embedded development — soldering, debugging, and shipping.</p>
+          <div class="stats">
+            <div class="stat"><span class="stat-num" data-target="20">0</span><span>Projects</span></div>
+            <div class="stat"><span class="stat-num" data-target="5">0</span><span>Years Exp</span></div>
+            <div class="stat"><span class="stat-num" data-target="15">0</span><span>Technologies</span></div>
+          </div>
+        </div>
+        <div class="about-card reveal">
+          <div class="card-glow"></div>
+          <div class="avatar">YR</div>
+          <h3>Yashas R</h3>
+          <p>Electronics & IoT Engineer</p>
+          <div class="badge-row">
+            <span class="badge">Open to Work</span>
+            <span class="badge">Remote Friendly</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Projects</span>
+        <h2>Electronics & IoT builds</h2>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card reveal" data-project="plant">
+          <div class="project-image" style="background:linear-gradient(135deg,#2e7d32,#81c784);">🌿</div>
+          <span class="status-badge completed">Completed</span>
+          <h3>Plant Health Monitoring System</h3>
+          <p>ESP32-based plant health monitor tracking humidity, soil moisture and light. Automatic water pump control with mobile monitoring.</p>
+          <div class="tech-tags"><span>ESP32</span><span>DHT11</span><span>Soil Moisture</span><span>LDR</span></div>
+          <div class="project-actions">
+            <button class="btn btn-primary view-details" data-project="plant">View Details</button>
+            <a href="https://github.com" target="_blank" rel="noopener" class="project-link">GitHub Repo →</a>
+          </div>
+        </article>
+        <article class="project-card reveal" data-project="postal">
+          <div class="project-image" style="background:linear-gradient(135deg,#1565c0,#42a5f5);">📦</div>
+          <span class="status-badge completed">Completed</span>
+          <h3>Smart Postal Sorting System</h3>
+          <p>Arduino-based automatic sorting of black and white objects using IR sensor and servo motor actuation.</p>
+          <div class="tech-tags"><span>Arduino Uno</span><span>IR Sensor</span><span>Servo Motor</span></div>
+          <div class="project-actions">
+            <button class="btn btn-primary view-details" data-project="postal">View Details</button>
+            <a href="https://github.com" target="_blank" rel="noopener" class="project-link">GitHub Repo →</a>
+          </div>
+        </article>
+        <article class="project-card reveal" data-project="spotify">
+          <div class="project-image" style="background:linear-gradient(135deg,#6a1b9a,#ab47bc);">🎵</div>
+          <span class="status-badge in-progress">In Progress</span>
+          <h3>ESP32 Spotify Display</h3>
+          <p>ESP32 with ST7735 TFT display showing live Spotify song info (title, artist, album art) over Bluetooth.</p>
+          <div class="tech-tags"><span>ESP32</span><span>ST7735 TFT</span><span>Bluetooth</span></div>
+          <div class="project-actions">
+            <button class="btn btn-primary view-details" data-project="spotify">View Details</button>
+            <a href="https://github.com" target="_blank" rel="noopener" class="project-link">GitHub Repo →</a>
+          </div>
+        </article>
+        <article class="project-card reveal" data-project="bussid">
+          <div class="project-image" style="background:linear-gradient(135deg,#ef6c00,#ffa726);">🎮</div>
+          <span class="status-badge completed">Completed</span>
+          <h3>BUSSID Bluetooth Steering Controller</h3>
+          <p>Wireless steering controller for BUSSID using ESP32, 10K potentiometer and BLE gamepad emulation.</p>
+          <div class="tech-tags"><span>ESP32</span><span>10K Potentiometer</span><span>BLE Gamepad</span></div>
+          <div class="project-actions">
+            <button class="btn btn-primary view-details" data-project="bussid">View Details</button>
+            <a href="https://github.com" target="_blank" rel="noopener" class="project-link">GitHub Repo →</a>
+          </div>
+        </article>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Skills</span>
+        <h2>Technologies I work with</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card reveal"><span>⚡</span><h4>Embedded C/C++</h4></div>
+        <div class="skill-card reveal"><span>🔌</span><h4>PCB Design (KiCad)</h4></div>
+        <div class="skill-card reveal"><span>📶</span><h4>MQTT / LoRaWAN</h4></div>
+        <div class="skill-card reveal"><span>🐍</span><h4>Python</h4></div>
+        <div class="skill-card reveal"><span>🌐</span><h4>Node.js / Web</h4></div>
+        <div class="skill-card reveal"><span>☁️</span><h4>AWS IoT / Cloud</h4></div>
+        <div class="skill-card reveal"><span>📊</span><h4>Node-RED / Dashboards</h4></div>
+        <div class="skill-card reveal"><span>🔧</span><h4>Soldering & Debugging</h4></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="resume" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Resume</span>
+        <h2>My resume</h2>
+      </div>
+      <div class="resume-card reveal">
+        <p>Download or view my full resume with education, skills, projects and certifications.</p>
+        <div class="resume-actions">
+          <a href="resume.html" class="btn btn-primary" target="_blank" rel="noopener">View Resume</a>
+          <a href="resume.html?print=1" target="_blank" rel="noopener" class="btn btn-ghost">Download Resume (PDF)</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Contact</span>
+        <h2>Let's build something together</h2>
+      </div>
+      <div class="contact-grid">
+        <form class="contact-form reveal" id="contactForm">
+          <div class="form-row">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+          </div>
+          <input type="text" name="subject" placeholder="Subject">
+          <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p class="form-status" id="formStatus"></p>
+        </form>
+        <div class="social-card reveal">
+          <h3>Connect with me</h3>
+          <div class="social-links">
+            <a href="https://github.com/yashasar45-source" target="_blank" rel="noopener" class="social-btn"><span>🐙</span> GitHub</a>
+            <a href="https://linkedin.com/in/yashas-a-r-5627432b2" target="_blank" rel="noopener" class="social-btn"><span>💼</span> LinkedIn</a>
+            <a href="mailto:yashasar45@gmail.com" class="social-btn"><span>✉️</span> Email</a>
+            <a href="https://wa.me/917795481658" target="_blank" rel="noopener" class="social-btn"><span>💬</span> WhatsApp</a>
+            <button type="button" class="social-btn" id="copyEmailBtn"><span>📋</span> Copy Email</button>
+            <a href="resume.html?print=1" target="_blank" rel="noopener" class="social-btn"><span>📄</span> Download Resume</a>
+          </div>
+          <p class="copy-status" id="copyStatus"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>© 2025 Yashas R. Built with ♥ and curiosity.</p>
+      <div class="footer-links">
+        <a href="https://github.com/yashasar45-source" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com/in/yashas-a-r-5627432b2" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:yashasar45@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div class="modal" id="projectModal" aria-hidden="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-content" role="dialog" aria-modal="true">
+      <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
